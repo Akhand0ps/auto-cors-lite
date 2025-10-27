@@ -12,7 +12,7 @@
 
 function autoCorsLite(options = {}){
 
-    const { allowOrigins=["*"],allowedCredentials = true} = options;
+    const { allowOrigins=["*"],allowCredentials = true} = options;
 
     return function(req,res,next){
 
@@ -21,7 +21,7 @@ function autoCorsLite(options = {}){
 
         //Determine if origin is allowed
 
-        const isAllowed = allowOrigins.include("*") || (origin && allowOrigins.includes(origin));
+        const isAllowed = allowOrigins.includes("*") || (origin && allowOrigins.includes(origin));
 
         if(isAllowed && origin){
             res.setHeader('Access-Control-Allow-Origin',origin);
@@ -38,12 +38,12 @@ function autoCorsLite(options = {}){
         );
         res.setHeader(
             "Access-Control-Allow-Headers",
-            "Conten-Type,Authorization"
+            "Content-Type,Authorization"
         );
 
-        if(allowedCredentials){
+        if(allowCredentials){
 
-            res.setHeader("Access-Control-Allow-Crendentials","true");
+            res.setHeader("Access-Control-Allow-Credentials","true");
         }
 
         //handle preflight requests
