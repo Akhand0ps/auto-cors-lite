@@ -1,0 +1,6 @@
+test/
+*.png
+*.log
+.github/
+example.js
+.gitignore

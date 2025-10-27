@@ -1,0 +1,13 @@
+{
+  "name": "auto-cors-lite",
+  "version": "1.0.0",
+  "description": "Zero-dependency Express middleware for automatic CORS handling and preflight support.",
+  "main": "index.js",
+  "keywords": ["cors", "express", "middleware", "auto", "lite", "nodejs"],
+  "author": "Akhand Pratap Singh",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Akhand0ps/auto-cors-lite"
+  }
+}
